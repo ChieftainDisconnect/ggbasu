@@ -1,0 +1,4 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+# Needed only for `platform: ninjatrader` followers (Windows).
+-r requirements.txt
+pythonnet>=3.0
